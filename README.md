@@ -4,6 +4,15 @@ A desktop **point-of-sale system for restaurants** built with **Python + Tkinter
 
 Everything runs **locally on the restaurant's PC** (no external server or internet connection is needed to operate) and uses SQLite as its database.
 
+## Demo
+<p align="center">
+  <a href="https://youtu.be/mUS_KBhHtos">
+    <img src="https://img.youtube.com/vi/mUS_KBhHtos/maxresdefault.jpg" alt="Watch the demo on YouTube" width="600">
+  </a>
+  <br>
+  <em>Demo video (in Spanish)</em>
+</p>
+
 > **Status:** designed, built and deployed by me for a real, small restaurant (name withheld). This public repository contains a sanitized copy: no business data, credentials or customer information.
 
 > **License:** source code published for **viewing only** — see [LICENSE](./LICENSE). All rights reserved.
